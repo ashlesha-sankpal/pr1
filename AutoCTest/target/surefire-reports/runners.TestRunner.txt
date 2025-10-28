@@ -1,0 +1,137 @@
+-------------------------------------------------------------------------------
+Test set: runners.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 22.34 s <<< FAILURE! -- in runners.TestRunner
+runners.TestRunner.runScenario["To verify open positions for students in carrear", "Verify amazon home page options"](1) -- Time elapsed: 10.58 s <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User logged in to application' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("User logged in to application")
+public void user_logged_in_to_application() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("User click on Careers option")
+public void user_click_on_careers_option() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User click on View open jobs under Opportunities for students")
+public void user_click_on_view_open_jobs_under_opportunities_for_students() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User select country of region as {string}")
+public void user_select_country_of_region_as(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User select city as {string}")
+public void user_select_city_as(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("Verify that all the results should have county code {string} and city name {string}")
+public void verify_that_all_the_results_should_have_county_code_and_city_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User logged in to application(file:///C:/Java%20Software/AutoCTest/src/test/resources/FeatureFile/Amazon.feature:6)
+
+runners.TestRunner.runScenario["To verify open positions for students in carrear", "Verify amazon home page options"](2) -- Time elapsed: 3.378 s <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User logged in to allipcation using userName 'Test@gmail.com' and password '12345'' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("User logged in to allipcation using userName {string} and password {string}")
+public void user_logged_in_to_allipcation_using_user_name_and_password(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("User click on Careers option")
+public void user_click_on_careers_option() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("User click on View open jobs under Opportunities for students")
+public void user_click_on_view_open_jobs_under_opportunities_for_students() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User select country of region as {string}")
+public void user_select_country_of_region_as(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User select city as {string}")
+public void user_select_city_as(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("Verify that all the results should have county code {string} and city name {string}")
+public void verify_that_all_the_results_should_have_county_code_and_city_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User logged in to allipcation using userName 'Test@gmail.com' and password '12345'(file:///C:/Java%20Software/AutoCTest/src/test/resources/FeatureFile/Amazon.feature:16)
+
+runners.TestRunner.runScenario["To verify open positions for students in carrear", "Verify amazon home page options"](3) -- Time elapsed: 3.362 s <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User on home page' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("User on home page")
+public void user_on_home_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("User click on Careers option")
+public void user_click_on_careers_option() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("User click on View open jobs under Opportunities for students")
+public void user_click_on_view_open_jobs_under_opportunities_for_students() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User select country of region as {string}")
+public void user_select_country_of_region_as(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User select city as {string}")
+public void user_select_city_as(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("Verify that all the results should have county code {string} and city name {string}")
+public void verify_that_all_the_results_should_have_county_code_and_city_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User on home page(file:///C:/Java%20Software/AutoCTest/src/test/resources/FeatureFile/Amazon.feature:26)
+
+runners.TestRunner.runScenario["User attempts to sign up with provided details", "Verify amazon home page options"](4) -- Time elapsed: 3.218 s <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User fill the sign up from with:' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given("User fill the sign up from with:")
+public void user_fill_the_sign_up_from_with(io.cucumber.datatable.DataTable dataTable) {
+    // Write code here that turns the phrase above into concrete actions
+    // For automatic transformation, change DataTable to one of
+    // E, List<E>, List<List<E>>, List<Map<K,V>>, Map<K,V> or
+    // Map<K, List<V>>. E,K,V must be a String, Integer, Float,
+    // Double, Byte, Short, Long, BigInteger or BigDecimal.
+    //
+    // For other transformations you can register a DataTableType.
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User fill the sign up from with:(file:///C:/Java%20Software/AutoCTest/src/test/resources/FeatureFile/Amazon.feature:34)
+

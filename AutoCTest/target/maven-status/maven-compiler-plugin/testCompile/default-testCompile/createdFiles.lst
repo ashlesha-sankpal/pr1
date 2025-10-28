@@ -1,0 +1,7 @@
+hooks\coreHooks.class
+pages\LoginPage.class
+pages\HomePage.class
+runners\TestRunner.class
+stepDef\StepDefinition.class
+pages\UniversityTalentPage.class
+pages\CareersPage.class
